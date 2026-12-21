@@ -38,7 +38,7 @@ The upstream app is available on [Google Play](https://play.google.com/store/app
 
 ## Build from source
 
-Requirements: JDK 25 and an Android SDK.
+Requirements: JDK 21 and an Android SDK.
 
 ```bash
 ./gradlew :app:assembleDebug       # debug APK

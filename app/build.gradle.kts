@@ -133,15 +133,6 @@ android {
   }
 }
 
-// Debug-signed release APKs get a fixed file name so CI and local builds produce the same artifact name.
-androidComponents {
-  onVariants(selector().withBuildType("release")) { variant ->
-    variant.outputs.forEach { output ->
-      output.outputFileName.set("voice-release-debug-signed.apk")
-    }
-  }
-}
-
 dependencies {
   implementation(projects.core.strings)
   implementation(projects.core.ui)

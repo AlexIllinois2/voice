@@ -38,7 +38,7 @@
 
 ## 从源码构建
 
-环境要求：JDK 25 与 Android SDK。
+环境要求：JDK 21 与 Android SDK。
 
 ```bash
 ./gradlew :app:assembleDebug       # debug APK
